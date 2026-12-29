@@ -1,0 +1,26 @@
+# Course material and raw files are not published (the shared data is in sql/)
+data/
+*.csv
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.bak
+*.mdf
+*.ldf
+*InsertData*.sql
+WTG-*
+
+# Secrets and local config
+.env
+*.local.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.vs/
+*.ssmssln
+*.ssmssqlproj
